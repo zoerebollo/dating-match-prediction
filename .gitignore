@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+Speed Dating Data.csv
+Speed Dating Data Key.doc
+results/
