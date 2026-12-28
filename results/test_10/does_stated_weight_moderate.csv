@@ -1,0 +1,7 @@
+quantity,estimate,ci_low,ci_high
+Attractive,0.19649,0.05114,0.33627
+Sincere,0.18786,0.073727,0.31849
+Intelligent,0.14983,0.048886,0.23758
+Fun,0.013534,-0.097276,0.1017
+Ambitious,0.068606,-0.06225,0.20318
+Shared interests,0.12907,0.022295,0.21653

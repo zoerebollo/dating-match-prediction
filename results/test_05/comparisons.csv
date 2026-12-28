@@ -1,0 +1,53 @@
+part,scenario,features,reference,metric,difference,ci_low,ci_high,p_value,splits_better
+alone,pre,satisfaction: woman's only,similarity,average_precision,0.025854,-0.043025,0.094733,0.44608,0.64
+alone,pre,satisfaction: man's only,similarity,average_precision,-0.040839,-0.075264,-0.0064138,0.022035,0.12
+alone,pre,satisfaction: mutual,similarity,average_precision,0.0062547,-0.053409,0.065918,0.83053,0.44
+alone,pre,satisfaction + similarity,similarity,average_precision,0.001897,-0.032626,0.03642,0.91065,0.44
+alone,pre,satisfaction: woman's only,similarity,roc_auc,0.049685,-0.03102,0.13039,0.21604,0.8
+alone,pre,satisfaction: man's only,similarity,roc_auc,-0.052227,-0.13186,0.027402,0.18845,0.28
+alone,pre,satisfaction: mutual,similarity,roc_auc,0.0056905,-0.075573,0.086954,0.88629,0.56
+alone,pre,satisfaction + similarity,similarity,roc_auc,0.010737,-0.054245,0.075719,0.73605,0.52
+alone,post,satisfaction: woman's only,similarity,average_precision,0.15565,0.11667,0.19463,1.8567e-08,1
+alone,post,satisfaction: man's only,similarity,average_precision,0.12847,0.051085,0.20585,0.0022094,1
+alone,post,satisfaction: mutual,similarity,average_precision,0.26936,0.20622,0.33251,5.554e-09,1
+alone,post,satisfaction + similarity,similarity,average_precision,0.26575,0.20688,0.32462,1.9228e-09,1
+alone,post,satisfaction: woman's only,similarity,roc_auc,0.21775,0.15163,0.28387,4.9752e-07,1
+alone,post,satisfaction: man's only,similarity,roc_auc,0.21965,0.13196,0.30733,2.7044e-05,1
+alone,post,satisfaction: mutual,similarity,roc_auc,0.28935,0.22192,0.35679,4.9891e-09,1
+alone,post,satisfaction + similarity,similarity,roc_auc,0.2868,0.22011,0.35349,4.7834e-09,1
+added,pre,+ similarity,baseline,average_precision,0.0068019,-0.0072082,0.020812,0.32633,0.84
+added,pre,+ satisfaction,baseline,average_precision,-0.00025269,-0.011945,0.01144,0.96479,0.48
+added,pre,+ both,baseline,average_precision,0.0035841,-0.0065977,0.013766,0.47456,0.68
+added,pre,+ similarity,baseline,roc_auc,0.003058,-0.0093513,0.015467,0.61567,0.6
+added,pre,+ satisfaction,baseline,roc_auc,0.00057363,-0.012512,0.013659,0.92866,0.6
+added,pre,+ both,baseline,roc_auc,0.0018349,-0.015379,0.019049,0.82773,0.6
+added,post,+ similarity,baseline,average_precision,-0.002501,-0.00974,0.0047381,0.48269,0.44
+added,post,+ satisfaction,baseline,average_precision,0.010958,0.00021309,0.021704,0.045961,0.88
+added,post,+ both,baseline,average_precision,0.0080139,-0.0034365,0.019464,0.16153,0.72
+added,post,+ similarity,baseline,roc_auc,-0.0016206,-0.0046224,0.0013811,0.27618,0.44
+added,post,+ satisfaction,baseline,roc_auc,0.0050177,-0.0014118,0.011447,0.12032,0.8
+added,post,+ both,baseline,roc_auc,0.0035001,-0.0022129,0.0092131,0.21821,0.72
+weights,pre,someone else's weights,own stated weights,average_precision,-0.010243,-0.026919,0.0064336,0.21708,0.2
+weights,pre,average person's weights,own stated weights,average_precision,-0.0085468,-0.023655,0.0065617,0.25446,0.28
+weights,pre,equal weights,own stated weights,average_precision,-0.013388,-0.034714,0.0079382,0.20742,0.2
+weights,pre,someone else's weights,own stated weights,roc_auc,-0.016174,-0.043181,0.010833,0.22841,0.28
+weights,pre,average person's weights,own stated weights,roc_auc,-0.011883,-0.038802,0.015035,0.3713,0.36
+weights,pre,equal weights,own stated weights,roc_auc,-0.011875,-0.037467,0.013716,0.34775,0.28
+weights,post,someone else's weights,own stated weights,average_precision,-0.023934,-0.052241,0.0043732,0.093771,0.16
+weights,post,average person's weights,own stated weights,average_precision,-0.0088881,-0.033186,0.015409,0.45761,0.36
+weights,post,equal weights,own stated weights,average_precision,-0.02127,-0.043569,0.0010284,0.060638,0.08
+weights,post,someone else's weights,own stated weights,roc_auc,-0.0075417,-0.019126,0.004043,0.19164,0.32
+weights,post,average person's weights,own stated weights,roc_auc,0.00031109,-0.0080716,0.0086938,0.93958,0.48
+weights,post,equal weights,own stated weights,roc_auc,-0.0054397,-0.013922,0.0030421,0.19809,0.2
+decision,pre,my preferences satisfied,similarity,average_precision,0.011866,-0.029548,0.053279,0.55982,0.44
+decision,pre,partner's preferences satisfied,similarity,average_precision,-0.025785,-0.062491,0.01092,0.16003,0.24
+decision,pre,both directions,similarity,average_precision,-0.0075387,-0.044031,0.028953,0.67364,0.28
+decision,pre,my preferences satisfied,similarity,roc_auc,0.017791,-0.026814,0.062396,0.4185,0.64
+decision,pre,partner's preferences satisfied,similarity,roc_auc,-0.040336,-0.082345,0.0016743,0.059085,0.12
+decision,pre,both directions,similarity,roc_auc,-0.0030979,-0.050125,0.04393,0.89299,0.32
+decision,post,my preferences satisfied,similarity,average_precision,0.24586,0.21245,0.27928,8.298e-14,1
+decision,post,partner's preferences satisfied,similarity,average_precision,0.01294,-0.030186,0.056067,0.54156,0.64
+decision,post,both directions,similarity,average_precision,0.24794,0.21619,0.2797,2.2572e-14,1
+decision,post,my preferences satisfied,similarity,roc_auc,0.25563,0.22433,0.28694,8.3738e-15,1
+decision,post,partner's preferences satisfied,similarity,roc_auc,0.016126,-0.025156,0.057408,0.42803,0.68
+decision,post,both directions,similarity,roc_auc,0.25588,0.22369,0.28807,1.5147e-14,1

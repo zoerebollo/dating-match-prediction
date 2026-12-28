@@ -1,0 +1,9 @@
+weights,reference,metric,difference,ci_low,ci_high,p_value,splits_better
+average stated weights,own stated weights,average_precision,0.0073581,-0.0063671,0.021083,0.27949,0.68
+equal weights,own stated weights,average_precision,-0.0073032,-0.017923,0.0033167,0.16866,0.2
+revealed weights (learned),own stated weights,average_precision,0.05668,0.036203,0.077157,6.933e-06,1
+attractiveness rating only,own stated weights,average_precision,-0.00274,-0.033736,0.028256,0.85676,0.44
+average stated weights,own stated weights,roc_auc,0.0017657,-0.0074329,0.010964,0.69548,0.56
+equal weights,own stated weights,roc_auc,-0.0076933,-0.014188,-0.0011987,0.02221,0.12
+revealed weights (learned),own stated weights,roc_auc,0.046156,0.033628,0.058685,7.6662e-08,1
+attractiveness rating only,own stated weights,roc_auc,0.018606,-0.003345,0.040557,0.093002,0.8

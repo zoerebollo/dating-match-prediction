@@ -1,0 +1,7 @@
+scenario,model,inner_ap,outer_ap
+post,RBF_SVM,0.5013,0.50579
+post,linear_SVM,0.4917,0.4997
+post,logistic,0.4998,0.50439
+pre,RBF_SVM,0.21813,0.21518
+pre,linear_SVM,0.20538,0.20249
+pre,logistic,0.20523,0.22597

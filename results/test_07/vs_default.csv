@@ -1,0 +1,55 @@
+scenario,model,rule,reference,metric,difference,ci_low,ci_high,p_value,splits_better
+pre,logistic,maximize F1,default,f1,0.29719,0.24856,0.34583,4.4379e-12,1
+pre,logistic,maximize F2 (favors recall),default,f1,0.29865,0.25389,0.34341,6.8863e-13,1
+pre,logistic,precision ≥ 0.5,default,f1,0.028628,-0.030665,0.087921,0.32896,0.36
+pre,logistic,maximize F1,default,precision,0.18136,0.14505,0.21768,2.7142e-10,1
+pre,logistic,maximize F2 (favors recall),default,precision,0.17629,0.14483,0.20775,2.6698e-11,1
+pre,logistic,precision ≥ 0.5,default,precision,0.092902,-0.095926,0.28173,0.32003,0.36
+pre,logistic,maximize F1,default,recall,0.86197,0.72523,0.9987,2.3035e-12,1
+pre,logistic,maximize F2 (favors recall),default,recall,0.99653,0.98769,1.0054,9.173e-42,1
+pre,logistic,precision ≥ 0.5,default,recall,0.0246,-0.039705,0.088906,0.43752,0.36
+pre,logistic_balanced,maximize F1,default,f1,0.0093392,-0.019061,0.037739,0.50382,0.76
+pre,logistic_balanced,maximize F2 (favors recall),default,f1,0.0087651,-0.026664,0.044194,0.61429,0.68
+pre,logistic_balanced,precision ≥ 0.5,default,f1,-0.25611,-0.34031,-0.17191,1.7289e-06,0
+pre,logistic_balanced,maximize F1,default,precision,-0.017963,-0.043589,0.0076636,0.16092,0.2
+pre,logistic_balanced,maximize F2 (favors recall),default,precision,-0.02391,-0.05507,0.0072488,0.12634,0.16
+pre,logistic_balanced,precision ≥ 0.5,default,precision,-0.077967,-0.29389,0.13796,0.46336,0.28
+pre,logistic_balanced,maximize F1,default,recall,0.3276,0.17064,0.48457,0.00024159,0.96
+pre,logistic_balanced,maximize F2 (favors recall),default,recall,0.46092,0.3716,0.55025,1.4172e-10,1
+pre,logistic_balanced,precision ≥ 0.5,default,recall,-0.51257,-0.59991,-0.42523,1.0304e-11,0
+pre,RBF_balanced,maximize F1,default,f1,0.016327,-0.028154,0.060808,0.45609,0.8
+pre,RBF_balanced,maximize F2 (favors recall),default,f1,0.018057,-0.034955,0.071069,0.48881,0.76
+pre,RBF_balanced,precision ≥ 0.5,default,f1,-0.17778,-0.29457,-0.060985,0.0044227,0.08
+pre,RBF_balanced,maximize F1,default,precision,-0.036794,-0.076055,0.0024657,0.064953,0.04
+pre,RBF_balanced,maximize F2 (favors recall),default,precision,-0.045115,-0.089007,-0.0012226,0.044411,0.04
+pre,RBF_balanced,precision ≥ 0.5,default,precision,0.015709,-0.2849,0.31632,0.91501,0.48
+pre,RBF_balanced,maximize F1,default,recall,0.40652,0.22761,0.58544,9.1467e-05,1
+pre,RBF_balanced,maximize F2 (favors recall),default,recall,0.5907,0.478,0.70339,1.036e-10,1
+pre,RBF_balanced,precision ≥ 0.5,default,recall,-0.28976,-0.40913,-0.17039,4.0527e-05,0
+post,logistic,maximize F1,default,f1,0.10061,0.052377,0.14883,0.000243,1
+post,logistic,maximize F2 (favors recall),default,f1,0.050832,-0.008159,0.10982,0.088004,0.84
+post,logistic,precision ≥ 0.5,default,f1,0.087758,0.053512,0.122,2.0027e-05,1
+post,logistic,maximize F1,default,precision,-0.17152,-0.25494,-0.088102,0.00028424,0
+post,logistic,maximize F2 (favors recall),default,precision,-0.29151,-0.35908,-0.22393,4.5187e-09,0
+post,logistic,precision ≥ 0.5,default,precision,-0.10069,-0.14253,-0.058851,4.5212e-05,0
+post,logistic,maximize F1,default,recall,0.30246,0.21367,0.39125,2.8668e-07,1
+post,logistic,maximize F2 (favors recall),default,recall,0.51383,0.43164,0.59602,2.7459e-12,1
+post,logistic,precision ≥ 0.5,default,recall,0.17671,0.13903,0.21439,9.2475e-10,1
+post,logistic_balanced,maximize F1,default,f1,0.011697,-0.01366,0.037053,0.35057,0.72
+post,logistic_balanced,maximize F2 (favors recall),default,f1,-0.033806,-0.064187,-0.0034244,0.030678,0.16
+post,logistic_balanced,precision ≥ 0.5,default,f1,0.0014897,-0.027339,0.030319,0.91595,0.52
+post,logistic_balanced,maximize F1,default,precision,0.066308,0.023532,0.10908,0.003847,0.88
+post,logistic_balanced,maximize F2 (favors recall),default,precision,-0.048516,-0.082753,-0.014279,0.0074168,0
+post,logistic_balanced,precision ≥ 0.5,default,precision,0.13426,0.094396,0.17412,3.4554e-07,1
+post,logistic_balanced,maximize F1,default,recall,-0.13156,-0.18845,-0.074662,7.4105e-05,0.04
+post,logistic_balanced,maximize F2 (favors recall),default,recall,0.071172,0.021086,0.12126,0.0072757,0.96
+post,logistic_balanced,precision ≥ 0.5,default,recall,-0.24686,-0.29019,-0.20353,1.9006e-11,0
+post,RBF_balanced,maximize F1,default,f1,-0.004507,-0.020567,0.011552,0.56783,0.32
+post,RBF_balanced,maximize F2 (favors recall),default,f1,-0.044023,-0.092204,0.0041588,0.071489,0.16
+post,RBF_balanced,precision ≥ 0.5,default,f1,-0.081361,-0.15229,-0.010429,0.026321,0.04
+post,RBF_balanced,maximize F1,default,precision,0.0045578,-0.028084,0.0372,0.77568,0.36
+post,RBF_balanced,maximize F2 (favors recall),default,precision,-0.090445,-0.12985,-0.051038,8.1045e-05,0
+post,RBF_balanced,precision ≥ 0.5,default,precision,0.073498,0.018935,0.12806,0.010398,0.96
+post,RBF_balanced,maximize F1,default,recall,-0.014557,-0.085248,0.056134,0.67463,0.44
+post,RBF_balanced,maximize F2 (favors recall),default,recall,0.16507,0.11013,0.22,2.0805e-06,1
+post,RBF_balanced,precision ≥ 0.5,default,recall,-0.2678,-0.35152,-0.18407,7.9162e-07,0

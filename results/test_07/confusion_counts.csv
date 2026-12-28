@@ -1,0 +1,25 @@
+scenario,model,rule,tp,fp,fn,tn,precision,recall
+pre,logistic,default,0,1,543,2745,0,0
+pre,logistic,maximize F1,462,2327,81,419,0.16565,0.85083
+pre,logistic,maximize F2 (favors recall),539,2703,4,43,0.16626,0.99263
+pre,logistic,precision ≥ 0.5,3,4,540,2742,0.42857,0.0055249
+pre,logistic_balanced,default,277,1220,266,1526,0.18504,0.51013
+pre,logistic_balanced,maximize F1,480,2377,63,369,0.16801,0.88398
+pre,logistic_balanced,maximize F2 (favors recall),540,2720,3,26,0.16564,0.99448
+pre,logistic_balanced,precision ≥ 0.5,7,10,536,2736,0.41176,0.012891
+pre,RBF_balanced,default,197,784,346,1962,0.20082,0.3628
+pre,RBF_balanced,maximize F1,433,2156,110,590,0.16725,0.79742
+pre,RBF_balanced,maximize F2 (favors recall),528,2601,15,145,0.16874,0.97238
+pre,RBF_balanced,precision ≥ 0.5,8,37,535,2709,0.17778,0.014733
+post,logistic,default,160,108,383,2638,0.59701,0.29466
+post,logistic,maximize F1,329,433,214,2313,0.43176,0.60589
+post,logistic,maximize F2 (favors recall),447,1005,96,1741,0.30785,0.8232
+post,logistic,precision ≥ 0.5,252,245,291,2501,0.50704,0.46409
+post,logistic_balanced,default,401,679,142,2067,0.3713,0.73849
+post,logistic_balanced,maximize F1,321,402,222,2344,0.44398,0.59116
+post,logistic_balanced,maximize F2 (favors recall),454,1038,89,1708,0.30429,0.8361
+post,logistic_balanced,precision ≥ 0.5,259,243,284,2503,0.51594,0.47698
+post,RBF_balanced,default,355,514,188,2232,0.40852,0.65378
+post,RBF_balanced,maximize F1,331,445,212,2301,0.42655,0.60958
+post,RBF_balanced,maximize F2 (favors recall),434,946,109,1800,0.31449,0.79926
+post,RBF_balanced,precision ≥ 0.5,224,228,319,2518,0.49558,0.41252

@@ -1,0 +1,65 @@
+scenario,model,features,reference,metric,difference,ci_low,ci_high,p_value,splits_better
+pre,logistic,"ward, best silhouette",no clusters,average_precision,-0.00096282,-0.01278,0.010855,0.86787,0.48
+pre,logistic,"ward, k=2",no clusters,average_precision,-0.00096282,-0.01278,0.010855,0.86787,0.48
+pre,logistic,"ward, k=3",no clusters,average_precision,-0.00061926,-0.018048,0.016809,0.94215,0.52
+pre,logistic,"ward, k=4",no clusters,average_precision,-0.0061753,-0.021955,0.0096043,0.4272,0.36
+pre,logistic,"ward, k=5",no clusters,average_precision,-0.010933,-0.038759,0.016893,0.42538,0.36
+pre,logistic,"ward, k=6",no clusters,average_precision,-0.012601,-0.041706,0.016503,0.38041,0.36
+pre,logistic,"average, best silhouette",no clusters,average_precision,-0.0038185,-0.031155,0.023518,0.7756,0.6
+pre,logistic,"complete, best silhouette",no clusters,average_precision,0.0031331,-0.010624,0.016891,0.64258,0.6
+pre,logistic,"ward, best silhouette",no clusters,roc_auc,-0.00078974,-0.0098668,0.0082873,0.859,0.56
+pre,logistic,"ward, k=2",no clusters,roc_auc,-0.00078974,-0.0098668,0.0082873,0.859,0.56
+pre,logistic,"ward, k=3",no clusters,roc_auc,-0.0040751,-0.019728,0.011578,0.59599,0.32
+pre,logistic,"ward, k=4",no clusters,roc_auc,-0.0072743,-0.023569,0.0090204,0.36603,0.28
+pre,logistic,"ward, k=5",no clusters,roc_auc,-0.0097823,-0.026781,0.0072159,0.24655,0.28
+pre,logistic,"ward, k=6",no clusters,roc_auc,-0.01076,-0.02938,0.0078598,0.24465,0.28
+pre,logistic,"average, best silhouette",no clusters,roc_auc,0.0074961,-0.0069595,0.021952,0.29515,0.84
+pre,logistic,"complete, best silhouette",no clusters,roc_auc,0.0039468,-0.011154,0.019048,0.59456,0.64
+pre,RBF_SVM,"ward, best silhouette",no clusters,average_precision,0.0023813,-0.0090939,0.013857,0.67225,0.64
+pre,RBF_SVM,"ward, k=2",no clusters,average_precision,0.0023813,-0.0090939,0.013857,0.67225,0.64
+pre,RBF_SVM,"ward, k=3",no clusters,average_precision,0.0029026,-0.01358,0.019385,0.71945,0.68
+pre,RBF_SVM,"ward, k=4",no clusters,average_precision,-3.3518e-06,-0.014043,0.014037,0.99961,0.6
+pre,RBF_SVM,"ward, k=5",no clusters,average_precision,0.0059323,-0.010362,0.022226,0.4597,0.56
+pre,RBF_SVM,"ward, k=6",no clusters,average_precision,0.0065001,-0.013114,0.026115,0.50055,0.72
+pre,RBF_SVM,"average, best silhouette",no clusters,average_precision,0.0040072,-0.0060095,0.014024,0.41713,0.6
+pre,RBF_SVM,"complete, best silhouette",no clusters,average_precision,0.0056111,-0.008277,0.019499,0.41258,0.64
+pre,RBF_SVM,"ward, best silhouette",no clusters,roc_auc,0.0061852,-0.010631,0.023002,0.45518,0.64
+pre,RBF_SVM,"ward, k=2",no clusters,roc_auc,0.0061852,-0.010631,0.023002,0.45518,0.64
+pre,RBF_SVM,"ward, k=3",no clusters,roc_auc,0.0021333,-0.021944,0.02621,0.85644,0.64
+pre,RBF_SVM,"ward, k=4",no clusters,roc_auc,-0.00077614,-0.021826,0.020274,0.93997,0.44
+pre,RBF_SVM,"ward, k=5",no clusters,roc_auc,0.0026351,-0.023859,0.029129,0.83909,0.48
+pre,RBF_SVM,"ward, k=6",no clusters,roc_auc,0.0038707,-0.024212,0.031953,0.77848,0.64
+pre,RBF_SVM,"average, best silhouette",no clusters,roc_auc,0.011253,-0.0093043,0.03181,0.26974,0.76
+pre,RBF_SVM,"complete, best silhouette",no clusters,roc_auc,0.0073813,-0.016759,0.031521,0.53395,0.52
+post,logistic,"ward, best silhouette",no clusters,average_precision,-0.0036033,-0.014053,0.0068463,0.48352,0.36
+post,logistic,"ward, k=2",no clusters,average_precision,-0.0036033,-0.014053,0.0068463,0.48352,0.36
+post,logistic,"ward, k=3",no clusters,average_precision,-0.0044858,-0.018471,0.0094997,0.51429,0.28
+post,logistic,"ward, k=4",no clusters,average_precision,-0.0098843,-0.025941,0.0061727,0.21609,0.16
+post,logistic,"ward, k=5",no clusters,average_precision,-0.011224,-0.025137,0.0026876,0.10888,0.16
+post,logistic,"ward, k=6",no clusters,average_precision,-0.011706,-0.027405,0.0039923,0.13688,0.24
+post,logistic,"average, best silhouette",no clusters,average_precision,-0.0044279,-0.020365,0.01151,0.5717,0.52
+post,logistic,"complete, best silhouette",no clusters,average_precision,-0.0021505,-0.017271,0.01297,0.77164,0.48
+post,logistic,"ward, best silhouette",no clusters,roc_auc,-0.0013021,-0.0068617,0.0042574,0.63319,0.52
+post,logistic,"ward, k=2",no clusters,roc_auc,-0.0013021,-0.0068617,0.0042574,0.63319,0.52
+post,logistic,"ward, k=3",no clusters,roc_auc,-0.0021328,-0.009325,0.0050594,0.54627,0.4
+post,logistic,"ward, k=4",no clusters,roc_auc,-0.0039651,-0.011649,0.0037184,0.29744,0.28
+post,logistic,"ward, k=5",no clusters,roc_auc,-0.0050034,-0.012443,0.0024362,0.17787,0.32
+post,logistic,"ward, k=6",no clusters,roc_auc,-0.0057304,-0.013143,0.001682,0.12367,0.24
+post,logistic,"average, best silhouette",no clusters,roc_auc,-0.0048547,-0.029662,0.019953,0.68987,0.52
+post,logistic,"complete, best silhouette",no clusters,roc_auc,-0.0024658,-0.012041,0.0071094,0.59996,0.48
+post,RBF_SVM,"ward, best silhouette",no clusters,average_precision,-0.00089626,-0.017167,0.015375,0.91043,0.4
+post,RBF_SVM,"ward, k=2",no clusters,average_precision,-0.00089626,-0.017167,0.015375,0.91043,0.4
+post,RBF_SVM,"ward, k=3",no clusters,average_precision,-0.0015182,-0.018757,0.015721,0.85729,0.4
+post,RBF_SVM,"ward, k=4",no clusters,average_precision,-0.0021317,-0.019394,0.015131,0.801,0.52
+post,RBF_SVM,"ward, k=5",no clusters,average_precision,-0.0087808,-0.028432,0.010871,0.36561,0.4
+post,RBF_SVM,"ward, k=6",no clusters,average_precision,-0.0098849,-0.028858,0.009088,0.29293,0.32
+post,RBF_SVM,"average, best silhouette",no clusters,average_precision,0.0039818,-0.014771,0.022735,0.66514,0.6
+post,RBF_SVM,"complete, best silhouette",no clusters,average_precision,-0.0011552,-0.017935,0.015625,0.8882,0.44
+post,RBF_SVM,"ward, best silhouette",no clusters,roc_auc,0.0011783,-0.010955,0.013311,0.84283,0.56
+post,RBF_SVM,"ward, k=2",no clusters,roc_auc,0.0011783,-0.010955,0.013311,0.84283,0.56
+post,RBF_SVM,"ward, k=3",no clusters,roc_auc,0.0073565,-0.0045856,0.019299,0.21577,0.72
+post,RBF_SVM,"ward, k=4",no clusters,roc_auc,0.0059125,-0.0063455,0.01817,0.32943,0.72
+post,RBF_SVM,"ward, k=5",no clusters,roc_auc,0.0052557,-0.0056233,0.016135,0.32868,0.76
+post,RBF_SVM,"ward, k=6",no clusters,roc_auc,0.0055989,-0.008116,0.019314,0.40779,0.76
+post,RBF_SVM,"average, best silhouette",no clusters,roc_auc,0.0035626,-0.0067534,0.013879,0.48286,0.64
+post,RBF_SVM,"complete, best silhouette",no clusters,roc_auc,0.00043328,-0.010584,0.01145,0.93598,0.52

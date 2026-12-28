@@ -1,0 +1,9 @@
+people,quantity,estimate,ci_low,ci_high
+364,Attractive,0.1087,-0.070304,0.2654
+364,Sincere,0.14524,0.045177,0.27228
+364,Intelligent,0.014743,-0.10128,0.12199
+364,Fun,0.042198,-0.062753,0.14677
+364,Ambitious,0.098924,-0.004954,0.20952
+364,Shared interests,0.047654,-0.031243,0.12429
+364,Within-person rank agreement,0.080303,0.037391,0.12929
+364,"  same, with a random other person's weights",0.045906,0.014705,0.083058

@@ -1,6 +1,6 @@
 .venv/
 __pycache__/
 *.pyc
+.DS_Store
 Speed Dating Data.csv
 Speed Dating Data Key.doc
-results/

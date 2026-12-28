@@ -1,0 +1,13 @@
+scenario,model,version,reference,metric,difference,ci_low,ci_high,p_value,splits_better
+pre,logistic,tuned,default,average_precision,-0.0027023,-0.024052,0.018648,0.79614,0.56
+pre,logistic,tuned,default,roc_auc,0.0074909,-0.0057727,0.020755,0.25522,0.76
+pre,linear_SVM,tuned,default,average_precision,0.010849,-0.032698,0.054396,0.61181,0.64
+pre,linear_SVM,tuned,default,roc_auc,0.016905,-0.058866,0.092677,0.64932,0.64
+pre,RBF_SVM,tuned,default,average_precision,0.020279,-0.022439,0.062996,0.33698,0.76
+pre,RBF_SVM,tuned,default,roc_auc,0.032751,-0.0070317,0.072534,0.10223,0.88
+post,logistic,tuned,default,average_precision,0.0096864,-0.012928,0.032301,0.38546,0.6
+post,logistic,tuned,default,roc_auc,0.0088147,-0.00058009,0.018209,0.064672,0.84
+post,linear_SVM,tuned,default,average_precision,0.01241,-0.019045,0.043866,0.42349,0.8
+post,linear_SVM,tuned,default,roc_auc,0.014969,8.764e-05,0.029851,0.048769,0.92
+post,RBF_SVM,tuned,default,average_precision,0.03113,0.0021779,0.060083,0.036183,0.96
+post,RBF_SVM,tuned,default,roc_auc,0.05026,0.03592,0.064601,1.7885e-07,1

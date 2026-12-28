@@ -1,0 +1,21 @@
+data,reg_covar,covariance,simulations,median_k,share_choosing_more_than_one
+real data,0.0001,diag,1,6,1
+real data,0.0001,full,1,6,1
+real data,0.01,diag,1,6,1
+real data,0.01,full,1,2,1
+"one group, exact answers",0.0001,diag,60,2,1
+"one group, exact answers",0.0001,full,60,1,0
+"one group, exact answers",0.01,diag,60,2,1
+"one group, exact answers",0.01,full,60,1,0
+"one group, rounded answers",0.0001,diag,60,2,1
+"one group, rounded answers",0.0001,full,60,1,0
+"one group, rounded answers",0.01,diag,60,2,1
+"one group, rounded answers",0.01,full,60,1,0
+one skewed group,0.0001,diag,60,2,1
+one skewed group,0.0001,full,60,2,0.56667
+one skewed group,0.01,diag,60,2,1
+one skewed group,0.01,full,60,1,0.4
+"real data, jittered",0.0001,diag,60,4,1
+"real data, jittered",0.0001,full,60,2,1
+"real data, jittered",0.01,diag,60,4,1
+"real data, jittered",0.01,full,60,2,1

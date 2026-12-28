@@ -1,0 +1,43 @@
+scenario,target,model,average_precision_mean,average_precision_std,roc_auc_mean,roc_auc_std
+pre,decision,one global model,0.49617,0.050142,0.57398,0.033905
+pre,match,one global model,0.18016,0.042026,0.50333,0.045277
+pre,match,direct match model (test 01),0.22862,0.083929,0.56082,0.053718
+pre,decision,"experts, k=2",0.50119,0.050475,0.57828,0.035798
+pre,match,"experts, k=2",0.18991,0.054139,0.50978,0.05554
+pre,decision,"partially pooled, k=2",0.49954,0.049166,0.5769,0.035915
+pre,match,"partially pooled, k=2",0.19255,0.057475,0.5097,0.055644
+pre,decision,"experts, k=2, shuffled",0.4929,0.050444,0.56995,0.031913
+pre,match,"experts, k=2, shuffled",0.18237,0.043335,0.50403,0.039731
+pre,decision,"experts, k=3",0.49299,0.048405,0.56932,0.030393
+pre,match,"experts, k=3",0.18554,0.055437,0.50592,0.051
+pre,decision,"partially pooled, k=3",0.48927,0.04805,0.56566,0.029886
+pre,match,"partially pooled, k=3",0.18441,0.056727,0.50173,0.048526
+pre,decision,"experts, k=3, shuffled",0.48634,0.047936,0.56378,0.030622
+pre,match,"experts, k=3, shuffled",0.18156,0.039361,0.49896,0.034597
+pre,decision,"experts, k=4",0.49182,0.044975,0.56591,0.029188
+pre,match,"experts, k=4",0.18749,0.045919,0.5047,0.043318
+pre,decision,"partially pooled, k=4",0.48612,0.041405,0.55938,0.027461
+pre,match,"partially pooled, k=4",0.18651,0.042609,0.49997,0.041905
+pre,decision,"experts, k=4, shuffled",0.48549,0.051095,0.56443,0.029974
+pre,match,"experts, k=4, shuffled",0.18555,0.04872,0.50488,0.040934
+post,decision,one global model,0.75265,0.022971,0.81538,0.018723
+post,match,one global model,0.52096,0.064741,0.8313,0.027749
+post,match,direct match model (test 01),0.49456,0.051996,0.81523,0.022056
+post,decision,"experts, k=2",0.75519,0.025494,0.81556,0.015616
+post,match,"experts, k=2",0.51916,0.070607,0.82942,0.027887
+post,decision,"partially pooled, k=2",0.75502,0.02632,0.81419,0.014776
+post,match,"partially pooled, k=2",0.51592,0.070734,0.82747,0.027739
+post,decision,"experts, k=2, shuffled",0.7491,0.022736,0.81208,0.018626
+post,match,"experts, k=2, shuffled",0.51701,0.064146,0.82889,0.027594
+post,decision,"experts, k=3",0.75285,0.024448,0.81253,0.015678
+post,match,"experts, k=3",0.51338,0.071475,0.82791,0.026312
+post,decision,"partially pooled, k=3",0.75005,0.025215,0.80979,0.015921
+post,match,"partially pooled, k=3",0.50599,0.071594,0.82456,0.0263
+post,decision,"experts, k=3, shuffled",0.74624,0.022679,0.81041,0.017626
+post,match,"experts, k=3, shuffled",0.51326,0.063809,0.82756,0.02762
+post,decision,"experts, k=4",0.75474,0.021653,0.81261,0.016252
+post,match,"experts, k=4",0.51215,0.069541,0.82657,0.025901
+post,decision,"partially pooled, k=4",0.75305,0.021709,0.80995,0.016099
+post,match,"partially pooled, k=4",0.5053,0.067169,0.82364,0.025443
+post,decision,"experts, k=4, shuffled",0.74313,0.024454,0.80849,0.017639
+post,match,"experts, k=4, shuffled",0.50948,0.065775,0.82583,0.027061

@@ -1,0 +1,17 @@
+scenario,model,features,reference,metric,difference,ci_low,ci_high,p_value,splits_better
+pre,logistic,hard (hierarchical),GMM soft (BIC),average_precision,0.0055027,-0.025328,0.036333,0.71583,0.68
+pre,logistic,GMM hard labels,GMM soft (BIC),average_precision,-0.00021818,-0.0092188,0.0087825,0.96051,0.56
+pre,logistic,hard (hierarchical),GMM soft (BIC),roc_auc,0.011035,-0.017368,0.039437,0.43051,0.72
+pre,logistic,GMM hard labels,GMM soft (BIC),roc_auc,0.0001931,-0.0098012,0.010187,0.96852,0.56
+pre,RBF_SVM,hard (hierarchical),GMM soft (BIC),average_precision,0.0033772,-0.020363,0.027117,0.77158,0.56
+pre,RBF_SVM,GMM hard labels,GMM soft (BIC),average_precision,0.00022573,-0.0089832,0.0094346,0.96007,0.56
+pre,RBF_SVM,hard (hierarchical),GMM soft (BIC),roc_auc,0.003741,-0.032886,0.040368,0.83482,0.52
+pre,RBF_SVM,GMM hard labels,GMM soft (BIC),roc_auc,-0.0028327,-0.017821,0.012156,0.69994,0.4
+post,logistic,hard (hierarchical),GMM soft (BIC),average_precision,0.00012004,-0.020332,0.020572,0.99044,0.56
+post,logistic,GMM hard labels,GMM soft (BIC),average_precision,-0.00047378,-0.0063692,0.0054216,0.86965,0.44
+post,logistic,hard (hierarchical),GMM soft (BIC),roc_auc,-0.003344,-0.029872,0.023184,0.79696,0.44
+post,logistic,GMM hard labels,GMM soft (BIC),roc_auc,-0.0006229,-0.0049459,0.0037001,0.76873,0.44
+post,RBF_SVM,hard (hierarchical),GMM soft (BIC),average_precision,0.0060123,-0.014826,0.026851,0.5571,0.68
+post,RBF_SVM,GMM hard labels,GMM soft (BIC),average_precision,5.0731e-05,-0.014398,0.014499,0.99428,0.36
+post,RBF_SVM,hard (hierarchical),GMM soft (BIC),roc_auc,-0.0015101,-0.01437,0.01135,0.81057,0.44
+post,RBF_SVM,GMM hard labels,GMM soft (BIC),roc_auc,-0.001422,-0.011511,0.0086675,0.77364,0.32

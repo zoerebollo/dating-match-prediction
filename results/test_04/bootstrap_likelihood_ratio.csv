@@ -1,0 +1,4 @@
+null,observed_statistic,null_median,null_95th,p_value
+"one group, exact answers",459.36,19.188,36.137,0.0049751
+"one group, rounded answers",459.36,28.284,44.433,0.0049751
+one skewed group,459.36,122.72,154.2,0.0049751

@@ -1,0 +1,13 @@
+reg_covar,criterion,k,covariance,aic,bic,heldout_loglik,smallest_variance
+1e-06,AIC,8,full,2970,3652.5,-4.4086,1e-06
+1e-06,BIC,7,full,3003.4,3600.1,-4.0424,1e-06
+1e-06,held-out log-likelihood,7,full,3003.4,3600.1,-4.0424,1e-06
+0.0001,AIC,7,full,4207.1,4803.8,-5.2216,0.0001
+0.0001,BIC,5,full,4223.7,4648.7,-5.6838,0.0001
+0.0001,held-out log-likelihood,8,diag,4296,4651.6,-5.1879,0.0001
+0.01,AIC,8,full,5255,5937.5,-6.4621,0.01061
+0.01,BIC,6,diag,5313.4,5579,-6.2376,0.011325
+0.01,held-out log-likelihood,7,diag,5290.2,5600.8,-6.1231,0.011309
+0.1,AIC,4,full,5603.8,5943,-6.3631,0.23398
+0.1,BIC,3,diag,5658.9,5789.6,-6.4172,0.18358
+0.1,held-out log-likelihood,7,full,5624.5,6221.2,-6.3416,0.14459

@@ -1,0 +1,37 @@
+group,ratings,quantity,estimate,ci_low,ci_high,stated_weight,stated_rank,actual_rank
+everyone,own ratings,Attractive,1.3594,1.2505,1.5086,0.23954,1,1
+everyone,own ratings,Sincere,0.15333,0.040185,0.27126,0.17141,4,5
+everyone,own ratings,Intelligent,0.1946,0.066351,0.31089,0.20459,2,4
+everyone,own ratings,Fun,0.7814,0.6647,0.91338,0.17353,3,2
+everyone,own ratings,Ambitious,-0.031983,-0.1001,0.032283,0.098638,6,6
+everyone,own ratings,Shared interests,0.74197,0.65045,0.84562,0.11229,5,3
+everyone,others' consensus,Attractive,0.80768,0.66621,1.0021,0.23954,1,1
+everyone,others' consensus,Sincere,-0.070855,-0.14191,-0.0020201,0.17141,4,6
+everyone,others' consensus,Intelligent,0.12832,0.023452,0.22259,0.20459,2,3
+everyone,others' consensus,Fun,0.28142,0.12488,0.426,0.17353,3,2
+everyone,others' consensus,Ambitious,0.012238,-0.10697,0.12275,0.098638,6,5
+everyone,others' consensus,Shared interests,0.084497,-0.0004642,0.15836,0.11229,5,4
+women,own ratings,Attractive,1.2349,1.0407,1.5014,0.1867,2,1
+women,own ratings,Sincere,0.13945,-0.023405,0.31519,0.18249,3,5
+women,own ratings,Intelligent,0.32561,0.19416,0.52038,0.21516,1,4
+women,own ratings,Fun,0.68581,0.4995,0.88206,0.17282,4,3
+women,own ratings,Ambitious,0.013067,-0.13284,0.13603,0.12025,6,6
+women,own ratings,Shared interests,0.94957,0.82026,1.0932,0.12258,5,2
+women,others' consensus,Attractive,0.67178,0.56221,0.81652,0.1867,2,1
+women,others' consensus,Sincere,-0.047982,-0.14899,0.037546,0.18249,3,6
+women,others' consensus,Intelligent,0.067712,-0.061994,0.17666,0.21516,1,4
+women,others' consensus,Fun,0.23036,0.061757,0.41766,0.17282,4,3
+women,others' consensus,Ambitious,-0.022214,-0.15949,0.11331,0.12025,6,5
+women,others' consensus,Shared interests,0.23534,0.09972,0.3598,0.12258,5,2
+men,own ratings,Attractive,1.5158,1.3563,1.7482,0.29143,1,1
+men,own ratings,Sincere,0.15029,0.0031855,0.33158,0.16052,4,4
+men,own ratings,Intelligent,0.069747,-0.13416,0.21717,0.19422,2,5
+men,own ratings,Fun,0.88901,0.69543,1.0948,0.17423,3,2
+men,own ratings,Ambitious,-0.075714,-0.19962,0.052728,0.077414,6,6
+men,own ratings,Shared interests,0.57162,0.40368,0.76864,0.10219,5,3
+men,others' consensus,Attractive,0.92433,0.70725,1.3479,0.29143,1,1
+men,others' consensus,Sincere,-0.11083,-0.28118,0.045583,0.16052,4,6
+men,others' consensus,Intelligent,0.19655,0.0095319,0.37063,0.19422,2,3
+men,others' consensus,Fun,0.37802,0.092664,0.59908,0.17423,3,2
+men,others' consensus,Ambitious,0.032884,-0.15471,0.1626,0.077414,6,4
+men,others' consensus,Shared interests,-0.07885,-0.27927,0.092884,0.10219,5,5
